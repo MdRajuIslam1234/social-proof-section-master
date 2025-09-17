@@ -1,0 +1,326 @@
+
+
+  .parent{
+  width: 100vw;
+  height: 100hv;
+  margin:0 8%;
+}
+
+.flexss{
+  
+  margin:-10px 0%;
+  display: flex;
+  justify-content: space-around;
+}
+
+
+.div1{
+  width: 50%;
+  font-family: sans-serif;
+  color: black;
+  font-size: 1.5rem;
+  margin:0 8%;
+}
+#for-color{
+  color:rgba(0, 0, 0, 0.7);
+  text-align:left;
+  font-size: 20px;
+}
+
+.div2{
+ width: 50%;
+ font-size: 20px;
+ color:darkmagenta;
+ display: flex;
+ flex-direction: column;
+ gap: 20px;
+ margin-top: 60px;
+ margin-right: 40px;
+}
+
+.star{
+  width:430px;
+  height: 60px;
+  background-color: #EFEAF0;
+  border-radius: 5px;
+  text-align: center;
+  line-height: 60px;
+  text-wrap: nowrap;
+}
+
+.one{
+  margin-left:0;
+}
+.two{
+  margin-left:30px;
+}
+.three{
+  margin-left:60px;
+}
+
+i{
+  font-size: 15px;
+  color: #F79541;
+  margin-right: 10px;
+}
+
+.div3{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+  margin: 35px 8%;
+}
+
+.box{
+  background-color: #511F50;
+  color:white;
+  border-radius: 5px;
+  height: 240px;
+  box-sizing: border-box;
+  padding: 30px 20px;
+}
+
+img{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  float: left;
+  margin-right: 25px;
+}
+
+
+
+span{
+  color: #BB5C96;
+}
+.second{
+  margin-top: 20px;
+}
+.third{
+  margin-top: 40px;
+}
+
+#spanss{
+  color: #3D153D;
+}
+
+
+@media screen and (max-width:700px){
+
+  .parent{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin:auto 5%;
+}
+
+.flexss{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+
+.div1{
+  width: 100%;
+  font-family: sans-serif;
+  color: black;
+  font-size: 1.5rem;
+}
+#for-color{
+  color:rgba(0, 0, 0, 0.7);
+  font-size: 20px;
+  text-align:center;
+  text-align-last: center;
+  width: 80%;
+}
+
+.div2{
+ width: 93%;
+ font-size: 20px;
+ color:darkmagenta;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ gap: 20px;
+ margin: 0 auto;
+}
+
+.star{
+  height: 60px;
+  background-color: #EFEAF0;
+  border-radius: 5px;
+  text-align: center;
+  line-height: 60px;
+  text-wrap: nowrap;
+}
+.one,.two,.three{
+  margin: 0 auto;
+  width: 90%;
+}
+
+
+i{
+  font-size: 15px;
+  color: #F79541;
+  margin-right: 10px;
+}
+
+
+.div3{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+.box{
+  width: 100%;
+  background-color: #511F50;
+  color:white;
+  border-radius: 5px;
+  height: 240px;
+  box-sizing: border-box;
+  padding: 30px 20px;
+}
+
+img{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  float: left;
+  margin-right: 25px;
+}
+
+span{
+  color: #BB5C96;
+}
+.second{
+  margin: 0;
+}
+.third{
+  margin:0;
+}
+
+h1{
+  text-align: center;
+  width: 80%;
+}
+
+
+}
+
+
+@media screen and (max-width:600px){
+
+  .parent{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin:auto 5%;
+}
+
+.flexss{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+
+.div1{
+  width: 100%;
+  font-family: sans-serif;
+  color: black;
+  font-size: 1.5rem;
+}
+#for-color{
+  color:rgba(0, 0, 0, 0.7);
+  font-size: 20px;
+  text-align:center;
+  text-align-last: center;
+  width: 80%;
+}
+
+.div2{
+ width: 93%;
+ font-size: 20px;
+ color:darkmagenta;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ gap: 20px;
+ margin: 0 auto;
+}
+
+.star{
+  height: 80px;
+  background-color: #EFEAF0;
+  border-radius: 5px;
+  text-align: center;
+  line-height: 60px;
+  text-wrap: wrap;
+}
+.one,.two,.three{
+  margin: 0 auto;
+  width: 90%;
+}
+
+/* #spanss{
+  position: relative;
+  bottom: 30px;
+  color:#3A1938;
+} */
+
+i{
+  font-size: 15px;
+  color: #F79541;
+  margin-right: 10px;
+}
+
+
+.div3{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+.box{
+  width: 100%;
+  background-color: #511F50;
+  color:white;
+  border-radius: 5px;
+  height: 240px;
+  box-sizing: border-box;
+  padding: 30px 20px;
+}
+
+img{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  float: left;
+  margin-right: 25px;
+}
+
+span{
+  color: #BB5C96;
+}
+.second{
+  margin: 0;
+}
+.third{
+  margin:0;
+}
+
+h1{
+  text-align: center;
+  width: 80%;
+  color:#4B1747 ;
+}
+
+b{
+ display: block;
+ margin-top: -30px;
+}
+
+
+}
